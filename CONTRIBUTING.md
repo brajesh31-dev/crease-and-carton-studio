@@ -1,0 +1,2 @@
+# Contributing
+Propose a substantive original visual or model correction and exact expected behavior. Preserve independently authored imagery, fictional sample data, abstract two-dimensional proportion geometry, annotation independence and unique visible metrics. Regenerate site and run deterministic checks, model oracle, actual app synthetic, HTTP and genuine existing Chrome if available. Do not supply real manufacture/cut/fold/engineering specifications, product branding, copied Framer assets or fake verification.
