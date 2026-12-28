@@ -1,0 +1,6 @@
+export const PRESETS=Object.freeze([{id:'oxide',title:'Oxide band',front:240,side:100,height:180},{id:'fold',title:'Low fold',front:180,side:150,height:220},{id:'stripe',title:'Stripe register',front:300,side:60,height:140},{id:'block',title:'Tall block',front:140,side:100,height:240}].map(Object.freeze));
+const bound=(v,min,max,fallback)=>Number.isFinite(v)?Math.max(min,Math.min(max,Math.round(v/10)*10)):fallback;
+export function initial(){return {...PRESETS[0],annotations:true}}
+export function edit(s,key,v){if(key==='id'){const p=PRESETS.find(p=>p.id===v);return p?{...p,annotations:s.annotations}:s}if(key==='annotations')return {...s,annotations:!!v};const ranges={front:[140,320,240],side:[50,160,100],height:[120,240,180]};if(!Object.hasOwn(ranges,key))return s;return {...s,[key]:bound(v,...ranges[key])}}
+export function measure(s){const total=2*(s.front+s.side),scale=Math.min(900/total,280/s.height),stripWidth=total*scale,stripHeight=s.height*scale,x=(1000-stripWidth)/2,y=(400-stripHeight)/2;let start=0;const panels=[s.front,s.side,s.front,s.side].map((width,index)=>{const p={index,type:index%2?'side':'front',width,start,x:x+start*scale,displayWidth:width*scale};start+=width;return p});return {total,scale,stripWidth,stripHeight,x,y,panels,dividers:panels.slice(1).map(p=>p.x)}}
+export const format=v=>String(Math.round((v+Number.EPSILON)*100)/100);
