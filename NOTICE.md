@@ -1,0 +1,2 @@
+# Provenance
+Crease & Carton Studio is original fictional code, illustration, prose and graphic panel proportions. The public [Foldex Framer listing](https://www.framer.com/marketplace/templates/foldex/) informed only broad collage editorial rhythm and topic organization. No template, layout, code, image, branding or text was acquired/copied. No actual package, customer, real brand, manufacturing, cutting, construction, engineering, safety or product claim. No license granted in this draft.
