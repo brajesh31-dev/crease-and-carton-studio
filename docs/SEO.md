@@ -1,0 +1,2 @@
+# SEO and route contract
+src/content.json base defines internal paths, exact canonical, titles, descriptions, Open Graph identity, asset prefix and sitemap. Nine canonical pages, custom404 noindex and no canonical, robots points to sitemap. The fictional art/text remains statically readable. No actual packaging product, customer, ratings, prices, engineering service, availability, trademark or fabricated business structured data. Metadata accurately states abstract graphic display studies.
